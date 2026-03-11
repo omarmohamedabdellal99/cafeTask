@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@48,400,0,0" />
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+    <title>cafe</title>
+</head>
+<body>
+
+<header>
+    <img src="logo.png" alt="logo" class="logo">
+    <ul>
+        <li><a href="#welcome">home</a></li>
+        <li><a href="#aboutUs">about</a></li>
+        <li><a href="#ourMenu">menu</a></li>
+        <li><a href="#services">services</a></li>
+        <li><a href="#contactUs">contact</a></li>
+    </ul>
+</header>
+
+<main>
+
+    <section class="welcome" id="welcome">
+        <h1>Welcome To Our Coffee Shop</h1>
+        <h3>Enjoy Your Coffee</h3>
+    </section>
+
+    <section class="aboutUs" id="aboutUs">
+        <h2>About Us</h2>
+        <div class="divaboutUs">
+            <div class="divImgAboutUs">
+                <img src="about.jpg" alt="">
+            </div>
+            <div class="divTextAboutUs">
+                <h3>Who are we ?</h3>
+                <p>We are a cozy coffee shop dedicated to creating a warm and welcoming space for coffee lovers. Our passion is serving high-quality coffee made from carefully selected beans, brewed with care and attention to detail. Whether you're here to relax, work, or meet friends, we aim to make every visit comfortable, memorable, and full of great taste.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="ourMenu" id="ourMenu">
+        <h2>Our menu</h2>
+        <div class="parentMenu">
+            <div class="menu1 menu">
+                <h4>Hot drinks</h4>
+                <img src="hotDrink.jpg" alt="" class="drink">
+            </div>
+            <div class="menu2 menu">
+                <h4>Cold drinks</h4>
+                <img src="coldDrink.jpg" alt="" class="drink">
+            </div>
+            <div class="menu3 menu">
+                <h4>Desserts</h4>
+                <img src="dessert.jpg" alt="" class="drink">
+            </div>
+            <div class="menu4 menu">
+                <h4>Bakery</h4>
+                <img src="bakery.jpg" alt="" class="drink">
+            </div>
+        </div>
+    </section>
+
+    <section class="parentServices" id="services">
+        <h2>Our Services</h2>
+        <div class="parentChildServices">
+            <div class="service1 services">
+                <span class="material-symbols-rounded">local_cafe</span>
+                <h3>Premium Coffee</h3>
+                <p>High-quality coffee brewed fresh every day for our customers.</p>
+            </div>
+            <div class="service2 services">
+                <span class="material-symbols-rounded">bakery_dining</span>
+                <h3>Fresh Snacks</h3>
+                <p>Delicious bakery items and snacks to pair perfectly with your coffee.</p>
+            </div>
+            <div class="service3 services">
+                <span class="material-symbols-rounded">local_shipping</span>
+                <h3>Fast Delivery</h3>
+                <p>Order online and get your coffee and snacks delivered to your door.</p>
+            </div>
+            <div class="service4 services">
+                <span class="material-symbols-rounded">wifi</span>
+                <h3>Free Wifi</h3>
+                <p>Stay connected with our high-speed Wi-Fi while you enjoy your coffee.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="contactUs" id="contactUs">
+        <h2 class="hello">Contact Us</h2>
+        <div class="contactContent">
+            <form action="">
+                <label for="userName">User Name</label>
+                <input type="text" id="userName">
+                <label for="userEmail">User Email</label>
+                <input type="email" id="userEmail">
+                <label for="address">User Address</label>
+                <input type="text" id="address">
+                <button type="submit">submit</button>
+            </form>
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3455.490288051633!2d31.4319133!3d29.9940753!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14583cbc68d4d2c5%3A0x383b90a6abbd8e85!2s429%20Street%209%2C%20New%20Cairo%201%2C%20Cairo%20Governorate%204722266!5e0!3m2!1sen!2seg!4v1764611808943!5m2!1sen!2seg"
+                style="border: 0; border-radius: 12px"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <h2>© 2025 IEEE Front-End Track. by Eman Ayman.</h2>
+</footer>
+
+</body>
+</html>
